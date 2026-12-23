@@ -1,7 +1,7 @@
 # Fedora 46 bootc base — pinned to SHA256 digest of the :46 stream tag
 # (multi-arch manifest list digest). Dependabot opens a PR when Fedora rebuilds
 # the :46 tag with a new digest.
-FROM quay.io/fedora/fedora-bootc:46@sha256:02be746e71b96792a80710b9f4a7320f75db921298a8ee6d8852511e8e63c94b
+FROM quay.io/fedora/fedora-bootc:46@sha256:c7c0905c5edae41f73ce6a484656037b88e990015bab0d72673ed436e010354b
 
 # Platform layer for headless ARM64 Raspberry Pi 4/5
 # Provides: WiFi, Tailscale VPN, node-exporter, SSH
